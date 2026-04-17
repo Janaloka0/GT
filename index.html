@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Block - Growtopedia</title>
+    <style>
+        /* Gaya Dasar */
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f6f6f6;
+            color: #202122;
+        }
+
+        a { color: #0645ad; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        /* Navbar Atas */
+        .navbar {
+            background-color: #ffffff;
+            border-bottom: 1px solid #a2a9b1;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .navbar-brand {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #2c3e50;
+            letter-spacing: 1px;
+        }
+        .search-bar {
+            padding: 5px 10px;
+            border: 1px solid #a2a9b1;
+            border-radius: 2px;
+            width: 250px;
+        }
+
+        /* Layout Utama */
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Sidebar Kiri */
+        .sidebar {
+            width: 200px;
+            padding: 20px;
+            background-color: #f6f6f6;
+            flex-shrink: 0;
+        }
+        .sidebar h3 {
+            font-size: 0.9em;
+            color: #54595d;
+            border-bottom: 1px solid #c8ccd1;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+            font-size: 0.9em;
+        }
+        .sidebar ul li { margin-bottom: 8px; }
+
+        /* Konten Utama */
+        .main-content {
+            flex-grow: 1;
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-left: 1px solid #a2a9b1;
+            border-right: 1px solid #a2a9b1;
+            min-height: 100vh;
+        }
+
+        h1 { border-bottom: 1px solid #a2a9b1; padding-bottom: 5px; margin-top: 0; font-family: 'Linux Libertine', Georgia, Times, serif; }
+        h2 { border-bottom: 1px solid #a2a9b1; padding-bottom: 5px; margin-top: 30px; font-family: 'Linux Libertine', Georgia, Times, serif; }
+        
+        /* Infobox (Kotak Info Kanan) */
+        .infobox {
+            float: right;
+            width: 300px;
+            border: 1px solid #a2a9b1;
+            background-color: #f8f9fa;
+            padding: 10px;
+            margin: 0 0 20px 20px;
+            font-size: 0.9em;
+            border-radius: 4px;
+        }
+        .infobox-header {
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            background-color: #eaecf0;
+            padding: 10px;
+            border-bottom: 1px solid #a2a9b1;
+            margin: -10px -10px 10px -10px;
+        }
+        .infobox table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .infobox th {
+            text-align: left;
+            width: 40%;
+            padding: 5px 0;
+            color: #54595d;
+        }
+        .infobox td {
+            text-align: right;
+            font-weight: bold;
+            padding: 5px 0;
+        }
+
+        /* Tabel Standar */
+        .wikitable {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .wikitable th, .wikitable td {
+            border: 1px solid #a2a9b1;
+            padding: 10px;
+            text-align: left;
+        }
+        .wikitable th { background-color: #eaecf0; }
+
+        /* Notes / Warning */
+        .note-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            font-size: 0.95em;
+        }
+
+        /* Responsif untuk Mobile */
+        @media (max-width: 768px) {
+            .container { flex-direction: column; }
+            .sidebar { width: 100%; padding: 10px 20px; border-bottom: 1px solid #a2a9b1; }
+            .infobox { float: none; width: 100%; margin: 0 0 20px 0; box-sizing: border-box; }
+            .main-content { padding: 20px; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-brand">🌍 Growtopedia</div>
+        <input type="text" class="search-bar" placeholder="Cari item, seed, world...">
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h3>Kategori Utama</h3>
+            <ul>
+                <li><a href="#">Halaman Utama</a></li>
+                <li><a href="#">Daftar Item</a></li>
+                <li><a href="#">Resep Splicing</a></li>
+                <li><a href="#">Panduan Pemula</a></li>
+            </ul>
+
+            <h3>Metode Farming</h3>
+            <ul>
+                <li><a href="#">Farmables List</a></li>
+                <li><a href="#">Massing Project</a></li>
+                <li><a href="#">Profit Harian</a></li>
+            </ul>
+
+            <h3>Komunitas</h3>
+            <ul>
+                <li><a href="#">Forum Diskusi</a></li>
+                <li><a href="#">Update Terbaru</a></li>
+                <li><a href="#">Bantuan</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h1>Orange Block</h1>
+
+            <div class="infobox">
+                <div class="infobox-header">Orange Block</div>
+                <div style="text-align: center; margin: 15px 0; font-size: 50px;">🟧</div>
+                <table>
+                    <tr><th>Tipe Item</th><td>Block / Farmable</td></tr>
+                    <tr><th>Waktu Tumbuh</th><td>±16 Menit</td></tr>
+                    <tr><th>Farmable?</th><td>Ya (Sangat Mudah)</td></tr>
+                    <tr><th>Hasil Seed</th><td>Maksimal 4 per pohon</td></tr>
+                    <tr><th>Hasil Gems</th><td>0 - 2 Gems</td></tr>
+                </table>
+                <div class="infobox-header" style="margin-top: 15px; background: transparent; border-top: 1px solid #a2a9b1;">Resep Splicing</div>
+                <table>
+                    <tr><td style="text-align: center;">🌺 Poppy Seed <br>+<br> 🧱 Brick Seed</td></tr>
+                </table>
+            </div>
+
+            <p><strong>Orange Block</strong> adalah item dasar berbentuk blok berwarna oranye polos. Item ini sangat populer di kalangan pemain baru karena merupakan salah satu <em>farmable</em> tercepat dan termudah untuk memulai perjalanan mengumpulkan World Lock (WL). Selain itu, blok ini adalah bahan krusial dalam rantai <a href="#">Massing Project</a> tingkat lanjut.</p>
+
+            <h2>Cara Mendapatkan</h2>
+            <p>Orange Block Seed dapat dibuat dengan menggabungkan (<em>splice</em>) dua jenis seed dasar. Kedua bahan baku ini bisa dibeli dengan mudah di world ber-tag <strong>SSP (Seed Shop Project)</strong>.</p>
+            
+            <table class="wikitable">
+                <tr>
+                    <th>Bahan 1</th>
+                    <th>Bahan 2</th>
+                    <th>Hasil Produksi</th>
+                </tr>
+                <tr>
+                    <td>🌺 Poppy Seed (100-200/WL)</td>
+                    <td>🧱 Brick Seed (50-70/WL)</td>
+                    <td>🟧 Orange Block Seed</td>
+                </tr>
+            </table>
+
+            <h2>Panduan Farming Pemula</h2>
+            <p>Karena sifatnya yang <em>farmable</em>, jumlah seed yang dihasilkan saat blok ini dihancurkan akan lebih banyak dari jumlah seed yang ditanam. Berikut adalah siklus farming yang direkomendasikan:</p>
+            <ol>
+                <li><strong>Splicing:</strong> Tanam Poppy Seed dan Brick Seed di blok yang sama.</li>
+                <li><strong>Inkubasi:</strong> Tunggu selama kurang lebih 16 menit hingga pohon berbuah.</li>
+                <li><strong>Panen:</strong> Pukul pohon menggunakan tangan atau <em>Tractor</em>.</li>
+                <li><strong>Siklus Ulang (Loop):</strong> Letakkan blok yang didapat, hancurkan, kumpulkan seed baru, lalu tanam kembali.</li>
+            </ol>
+
+            <h2>Ekonomi & Profitabilitas</h2>
+            <p>Metode ini terkenal dengan sebutan <strong>Low Risk, High Reward</strong> untuk pemula.</p>
+            <ul>
+                <li><strong>Modal Estimasi:</strong> 30 WL (Untuk membeli bahan baku 1.000 pohon).</li>
+                <li><strong>Harga Jual Pasar:</strong> 4 – 5 Orange Block Seeds per 1 WL.</li>
+                <li><strong>Proyeksi Pendapatan:</strong> 1.000 seeds dapat dijual seharga ±200 WL.</li>
+            </ul>
+
+            <div class="note-box">
+                <strong>Catatan Fluktuasi Pasar:</strong> Harga jual beli dapat berubah sewaktu-waktu tergantung pada jumlah pemain yang sedang melakukan proyek <em>massing</em> Science Station atau Military Radio. Selalu periksa harga di world <strong>BUYORANGE</strong> atau papan iklan sebelum menjual.
+            </div>
+
+            <h2>Jalur Progresi (Massing Tree)</h2>
+            <p>Pemain veteran menyarankan untuk tidak menjual seed Orange Block jika Anda memiliki waktu luang. Anda dapat menyimpannya untuk di-<em>splice</em> menjadi item dengan nilai jual yang jauh lebih tinggi. Rute umum yang digunakan adalah:</p>
+            <p>🟧 <strong>Orange Block</strong> &rarr; ☣️ <a href="#">Biohazard Sign</a> &rarr; 📻 <a href="#">Military Radio</a> &rarr; 🔬 <a href="#">Science Station</a></p>
+
+        </main>
+    </div>
+
+</body>
+</html>
